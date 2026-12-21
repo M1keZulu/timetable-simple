@@ -1,0 +1,103 @@
+{
+ "name": "infeasible",
+ "days": 2,
+ "periods": 2,
+ "rooms": [
+  {
+   "id": 0,
+   "name": "LAB-1",
+   "room_type": "lab",
+   "capacity": 24
+  },
+  {
+   "id": 1,
+   "name": "LH-1",
+   "room_type": "lecture",
+   "capacity": 30
+  }
+ ],
+ "sessions": [
+  {
+   "id": 0,
+   "name": "C001-LAB1",
+   "course": "C001",
+   "instructor": 0,
+   "groups": [
+    0
+   ],
+   "enrollment": 18,
+   "room_type": "lab"
+  },
+  {
+   "id": 1,
+   "name": "C002-LAB1",
+   "course": "C002",
+   "instructor": 1,
+   "groups": [
+    0
+   ],
+   "enrollment": 19,
+   "room_type": "lab"
+  },
+  {
+   "id": 2,
+   "name": "C003-LAB1",
+   "course": "C003",
+   "instructor": 0,
+   "groups": [
+    0
+   ],
+   "enrollment": 20,
+   "room_type": "lab"
+  },
+  {
+   "id": 3,
+   "name": "C004-LAB1",
+   "course": "C004",
+   "instructor": 1,
+   "groups": [
+    0
+   ],
+   "enrollment": 21,
+   "room_type": "lab"
+  },
+  {
+   "id": 4,
+   "name": "C005-LAB1",
+   "course": "C005",
+   "instructor": 0,
+   "groups": [
+    0
+   ],
+   "enrollment": 22,
+   "room_type": "lab"
+  }
+ ],
+ "instructors": [
+  "I01",
+  "I02"
+ ],
+ "groups": [
+  "G01"
+ ],
+ "slot_penalty": [
+  [
+   0.75,
+   0.8
+  ],
+  [
+   2.05,
+   2.1
+  ]
+ ],
+ "weights": {
+  "slot": 10.0,
+  "gap_student": 10.0,
+  "gap_instructor": 4.0,
+  "utilization": 20.0,
+  "day_balance": 12.0
+ },
+ "meta": {
+  "description": "5 lab sessions of one group in 4 slots with only one lab room"
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "name": "small",
+ "days": 5,
+ "periods": 4,
+ "rooms": [
+  {
+   "id": 0,
+   "name": "LH-1",
+   "room_type": "lecture",
+   "capacity": 60
+  },
+  {
+   "id": 1,
+   "name": "LH-2",
+   "room_type": "lecture",
+   "capacity": 45
+  },
+  {
+   "id": 2,
+   "name": "LAB-1",
+   "room_type": "lab",
+   "capacity": 24
+  },
+  {
+   "id": 3,
+   "name": "SEM-1",
+   "room_type": "seminar",
+   "capacity": 25
+  }
+ ],
+ "sessions": [
+  {
+   "id": 0,
+   "name": "C007-L1",
+   "course": "C007",
+   "instructor": 0,
+   "groups": [
+    0,
+    2
+   ],
+   "enrollment": 57,
+   "room_type": "lecture"
+  },
+  {
+   "id": 1,
+   "name": "C013-S2",
+   "course": "C013",
+   "instructor": 3,
+   "groups": [
+    2
+   ],
+   "enrollment": 15,
+   "room_type": "seminar"
+  },
+  {
+   "id": 2,
+   "name": "C001-L1",
+   "course": "C001",
+   "instructor": 3,
+   "groups": [
+    1
+   ],
+   "enrollment": 27,
+   "room_type": "lecture"
+  },
+  {
+   "id": 3,
+   "name": "C006-LAB1",
+   "course": "C006",
+   "instructor": 0,
+   "groups": [
+    2
+   ],
+   "enrollment": 12,
+   "room_type": "lab"
+  },
+  {
+   "id": 4,
+   "name": "C002-S1",
+   "course": "C002",
+   "instructor": 0,
+   "groups": [
+    0,
+    1
+   ],
+   "enrollment": 24,
+   "room_type": "seminar"
+  },
+  {
+   "id": 5,
+   "name": "C007-S2",
+   "course": "C007",
+   "instructor": 0,
+   "groups": [
+    0,
+    2
+   ],
+   "enrollment": 23,
+   "room_type": "seminar"
+  },
+  {
+   "id": 6,
+   "name": "C014-S1",
+   "course": "C014",
+   "instructor": 0,
+   "groups": [
+    2
+   ],
+   "enrollment": 18,
+   "room_type": "seminar"
+  },
+  {
+   "id": 7,
+   "name": "C004-L1",
+   "course": "C004",
+   "instructor": 0,
+   "groups": [
+    1
+   ],
+   "enrollment": 38,
+   "room_type": "lecture"
+  },
+  {
+   "id": 8,
+   "name": "C013-S1",
+   "course": "C013",
+   "instructor": 3,
+   "groups": [
+    2
+   ],
+   "enrollment": 12,
+   "room_type": "seminar"
+  },
+  {
+   "id": 9,
+   "name": "C009-LAB1",
+   "course": "C009",
+   "instructor": 2,
+   "groups": [
+    0
+   ],
+   "enrollment": 13,
+   "room_type": "lab"
+  },
+  {
+   "id": 10,
+   "name": "C010-L1",
+   "course": "C010",
+   "instructor": 3,
+   "groups": [
+    1
+   ],
+   "enrollment": 55,
+   "room_type": "lecture"
+  },
+  {
+   "id": 11,
+   "name": "C006-L2",
+   "course": "C006",
+   "instructor": 0,
+   "groups": [
+    2
+   ],
+   "enrollment": 33,
+   "room_type": "lecture"
+  },
+  {
+   "id": 12,
+   "name": "C003-L1",
+   "course": "C003",
+   "instructor": 3,
+   "groups": [
+    2
+   ],
+   "enrollment": 45,
+   "room_type": "lecture"
+  },
+  {
+   "id": 13,
+   "name": "C008-L1",
+   "course": "C008",
+   "instructor": 0,
+   "groups": [
+    2
+   ],
+   "enrollment": 31,
+   "room_type": "lecture"
+  },
+  {
+   "id": 14,
+   "name": "C010-LAB2",
+   "course": "C010",
+   "instructor": 3,
+   "groups": [
+    1
+   ],
+   "enrollment": 22,
+   "room_type": "lab"
+  },
+  {
+   "id": 15,
+   "name": "C012-L1",
+   "course": "C012",
+   "instructor": 0,
+   "groups": [
+    1
+   ],
+   "enrollment": 21,
+   "room_type": "lecture"
+  },
+  {
+   "id": 16,
+   "name": "C005-LAB1",
+   "course": "C005",
+   "instructor": 0,
+   "groups": [
+    2
+   ],
+   "enrollment": 19,
+   "room_type": "lab"
+  },
+  {
+   "id": 17,
+   "name": "C011-L1",
+   "course": "C011",
+   "instructor": 3,
+   "groups": [
+    2
+   ],
+   "enrollment": 34,
+   "room_type": "lecture"
+  },
+  {
+   "id": 18,
+   "name": "C015-LAB1",
+   "course": "C015",
+   "instructor": 0,
+   "groups": [
+    0,
+    1
+   ],
+   "enrollment": 20,
+   "room_type": "lab"
+  },
+  {
+   "id": 19,
+   "name": "C009-L2",
+   "course": "C009",
+   "instructor": 2,
+   "groups": [
+    0
+   ],
+   "enrollment": 33,
+   "room_type": "lecture"
+  }
+ ],
+ "instructors": [
+  "I01",
+  "I02",
+  "I03",
+  "I04",
+  "I05"
+ ],
+ "groups": [
+  "G01",
+  "G02",
+  "G03"
+ ],
+ "slot_penalty": [
+  [
+   0.5,
+   0.0,
+   0.25,
+   0.8
+  ],
+  [
+   0.5,
+   0.0,
+   0.25,
+   0.8
+  ],
+  [
+   0.5,
+   0.0,
+   0.25,
+   0.8
+  ],
+  [
+   0.5,
+   0.0,
+   0.25,
+   0.8
+  ],
+  [
+   0.8,
+   0.3,
+   1.55,
+   2.1
+  ]
+ ],
+ "weights": {
+  "slot": 10.0,
+  "gap_student": 10.0,
+  "gap_instructor": 4.0,
+  "utilization": 20.0,
+  "day_balance": 12.0
+ },
+ "meta": {
+  "seed": 11,
+  "description": "20 sessions, 5x4 slots, 4 rooms",
+  "planted_attempts": 1
+ }
+}

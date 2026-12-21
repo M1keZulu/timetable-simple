@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+
+# Document-generating scripts (keep the generated report/presentation files)
+docs/build_*.py

@@ -1,0 +1,5 @@
+matplotlib>=3.7
+# optional: only needed to rebuild docs/report.pdf and docs/presentation.pptx
+markdown>=3.5
+python-pptx>=1.0
+Pillow>=9.0

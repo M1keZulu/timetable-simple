@@ -1,0 +1,683 @@
+{
+ "name": "medium",
+ "days": 5,
+ "periods": 5,
+ "rooms": [
+  {
+   "id": 0,
+   "name": "LH-1",
+   "room_type": "lecture",
+   "capacity": 100
+  },
+  {
+   "id": 1,
+   "name": "LH-2",
+   "room_type": "lecture",
+   "capacity": 80
+  },
+  {
+   "id": 2,
+   "name": "LH-3",
+   "room_type": "lecture",
+   "capacity": 60
+  },
+  {
+   "id": 3,
+   "name": "LH-4",
+   "room_type": "lecture",
+   "capacity": 45
+  },
+  {
+   "id": 4,
+   "name": "LAB-1",
+   "room_type": "lab",
+   "capacity": 30
+  },
+  {
+   "id": 5,
+   "name": "LAB-2",
+   "room_type": "lab",
+   "capacity": 22
+  },
+  {
+   "id": 6,
+   "name": "SEM-1",
+   "room_type": "seminar",
+   "capacity": 32
+  },
+  {
+   "id": 7,
+   "name": "SEM-2",
+   "room_type": "seminar",
+   "capacity": 24
+  }
+ ],
+ "sessions": [
+  {
+   "id": 0,
+   "name": "C037-L1",
+   "course": "C037",
+   "instructor": 7,
+   "groups": [
+    2
+   ],
+   "enrollment": 50,
+   "room_type": "lecture"
+  },
+  {
+   "id": 1,
+   "name": "C004-S1",
+   "course": "C004",
+   "instructor": 0,
+   "groups": [
+    0
+   ],
+   "enrollment": 20,
+   "room_type": "seminar"
+  },
+  {
+   "id": 2,
+   "name": "C016-LAB2",
+   "course": "C016",
+   "instructor": 1,
+   "groups": [
+    4
+   ],
+   "enrollment": 29,
+   "room_type": "lab"
+  },
+  {
+   "id": 3,
+   "name": "C001-S1",
+   "course": "C001",
+   "instructor": 8,
+   "groups": [
+    3
+   ],
+   "enrollment": 24,
+   "room_type": "seminar"
+  },
+  {
+   "id": 4,
+   "name": "C022-L1",
+   "course": "C022",
+   "instructor": 3,
+   "groups": [
+    3
+   ],
+   "enrollment": 69,
+   "room_type": "lecture"
+  },
+  {
+   "id": 5,
+   "name": "C019-LAB1",
+   "course": "C019",
+   "instructor": 4,
+   "groups": [
+    0
+   ],
+   "enrollment": 19,
+   "room_type": "lab"
+  },
+  {
+   "id": 6,
+   "name": "C003-L1",
+   "course": "C003",
+   "instructor": 7,
+   "groups": [
+    2,
+    4
+   ],
+   "enrollment": 98,
+   "room_type": "lecture"
+  },
+  {
+   "id": 7,
+   "name": "C005-LAB1",
+   "course": "C005",
+   "instructor": 2,
+   "groups": [
+    2
+   ],
+   "enrollment": 28,
+   "room_type": "lab"
+  },
+  {
+   "id": 8,
+   "name": "C023-L1",
+   "course": "C023",
+   "instructor": 8,
+   "groups": [
+    1
+   ],
+   "enrollment": 48,
+   "room_type": "lecture"
+  },
+  {
+   "id": 9,
+   "name": "C003-L2",
+   "course": "C003",
+   "instructor": 7,
+   "groups": [
+    2,
+    4
+   ],
+   "enrollment": 68,
+   "room_type": "lecture"
+  },
+  {
+   "id": 10,
+   "name": "C017-L1",
+   "course": "C017",
+   "instructor": 4,
+   "groups": [
+    0
+   ],
+   "enrollment": 62,
+   "room_type": "lecture"
+  },
+  {
+   "id": 11,
+   "name": "C017-LAB2",
+   "course": "C017",
+   "instructor": 4,
+   "groups": [
+    0
+   ],
+   "enrollment": 20,
+   "room_type": "lab"
+  },
+  {
+   "id": 12,
+   "name": "C004-L2",
+   "course": "C004",
+   "instructor": 0,
+   "groups": [
+    0
+   ],
+   "enrollment": 79,
+   "room_type": "lecture"
+  },
+  {
+   "id": 13,
+   "name": "C033-L1",
+   "course": "C033",
+   "instructor": 1,
+   "groups": [
+    1
+   ],
+   "enrollment": 35,
+   "room_type": "lecture"
+  },
+  {
+   "id": 14,
+   "name": "C031-L1",
+   "course": "C031",
+   "instructor": 2,
+   "groups": [
+    3
+   ],
+   "enrollment": 75,
+   "room_type": "lecture"
+  },
+  {
+   "id": 15,
+   "name": "C011-L1",
+   "course": "C011",
+   "instructor": 2,
+   "groups": [
+    0,
+    2
+   ],
+   "enrollment": 34,
+   "room_type": "lecture"
+  },
+  {
+   "id": 16,
+   "name": "C028-L1",
+   "course": "C028",
+   "instructor": 0,
+   "groups": [
+    1
+   ],
+   "enrollment": 45,
+   "room_type": "lecture"
+  },
+  {
+   "id": 17,
+   "name": "C025-S1",
+   "course": "C025",
+   "instructor": 0,
+   "groups": [
+    4
+   ],
+   "enrollment": 18,
+   "room_type": "seminar"
+  },
+  {
+   "id": 18,
+   "name": "C013-S2",
+   "course": "C013",
+   "instructor": 1,
+   "groups": [
+    4
+   ],
+   "enrollment": 12,
+   "room_type": "seminar"
+  },
+  {
+   "id": 19,
+   "name": "C034-L1",
+   "course": "C034",
+   "instructor": 4,
+   "groups": [
+    1
+   ],
+   "enrollment": 80,
+   "room_type": "lecture"
+  },
+  {
+   "id": 20,
+   "name": "C035-LAB1",
+   "course": "C035",
+   "instructor": 2,
+   "groups": [
+    4
+   ],
+   "enrollment": 13,
+   "room_type": "lab"
+  },
+  {
+   "id": 21,
+   "name": "C038-L2",
+   "course": "C038",
+   "instructor": 7,
+   "groups": [
+    0
+   ],
+   "enrollment": 35,
+   "room_type": "lecture"
+  },
+  {
+   "id": 22,
+   "name": "C014-LAB1",
+   "course": "C014",
+   "instructor": 8,
+   "groups": [
+    1,
+    4
+   ],
+   "enrollment": 20,
+   "room_type": "lab"
+  },
+  {
+   "id": 23,
+   "name": "C007-S1",
+   "course": "C007",
+   "instructor": 2,
+   "groups": [
+    4
+   ],
+   "enrollment": 30,
+   "room_type": "seminar"
+  },
+  {
+   "id": 24,
+   "name": "C030-L2",
+   "course": "C030",
+   "instructor": 7,
+   "groups": [
+    2
+   ],
+   "enrollment": 53,
+   "room_type": "lecture"
+  },
+  {
+   "id": 25,
+   "name": "C006-LAB2",
+   "course": "C006",
+   "instructor": 8,
+   "groups": [
+    1
+   ],
+   "enrollment": 20,
+   "room_type": "lab"
+  },
+  {
+   "id": 26,
+   "name": "C024-S1",
+   "course": "C024",
+   "instructor": 5,
+   "groups": [
+    1,
+    2
+   ],
+   "enrollment": 32,
+   "room_type": "seminar"
+  },
+  {
+   "id": 27,
+   "name": "C015-L2",
+   "course": "C015",
+   "instructor": 7,
+   "groups": [
+    3,
+    4
+   ],
+   "enrollment": 50,
+   "room_type": "lecture"
+  },
+  {
+   "id": 28,
+   "name": "C021-L2",
+   "course": "C021",
+   "instructor": 8,
+   "groups": [
+    1
+   ],
+   "enrollment": 25,
+   "room_type": "lecture"
+  },
+  {
+   "id": 29,
+   "name": "C006-LAB1",
+   "course": "C006",
+   "instructor": 8,
+   "groups": [
+    1
+   ],
+   "enrollment": 17,
+   "room_type": "lab"
+  },
+  {
+   "id": 30,
+   "name": "C032-S1",
+   "course": "C032",
+   "instructor": 5,
+   "groups": [
+    0
+   ],
+   "enrollment": 19,
+   "room_type": "seminar"
+  },
+  {
+   "id": 31,
+   "name": "C010-S2",
+   "course": "C010",
+   "instructor": 8,
+   "groups": [
+    2
+   ],
+   "enrollment": 28,
+   "room_type": "seminar"
+  },
+  {
+   "id": 32,
+   "name": "C013-LAB1",
+   "course": "C013",
+   "instructor": 1,
+   "groups": [
+    4
+   ],
+   "enrollment": 26,
+   "room_type": "lab"
+  },
+  {
+   "id": 33,
+   "name": "C020-S1",
+   "course": "C020",
+   "instructor": 8,
+   "groups": [
+    2
+   ],
+   "enrollment": 14,
+   "room_type": "seminar"
+  },
+  {
+   "id": 34,
+   "name": "C029-L2",
+   "course": "C029",
+   "instructor": 3,
+   "groups": [
+    0
+   ],
+   "enrollment": 65,
+   "room_type": "lecture"
+  },
+  {
+   "id": 35,
+   "name": "C030-L1",
+   "course": "C030",
+   "instructor": 7,
+   "groups": [
+    2
+   ],
+   "enrollment": 66,
+   "room_type": "lecture"
+  },
+  {
+   "id": 36,
+   "name": "C009-S1",
+   "course": "C009",
+   "instructor": 5,
+   "groups": [
+    0
+   ],
+   "enrollment": 12,
+   "room_type": "seminar"
+  },
+  {
+   "id": 37,
+   "name": "C027-S1",
+   "course": "C027",
+   "instructor": 5,
+   "groups": [
+    3
+   ],
+   "enrollment": 16,
+   "room_type": "seminar"
+  },
+  {
+   "id": 38,
+   "name": "C021-L1",
+   "course": "C021",
+   "instructor": 8,
+   "groups": [
+    1
+   ],
+   "enrollment": 43,
+   "room_type": "lecture"
+  },
+  {
+   "id": 39,
+   "name": "C018-L1",
+   "course": "C018",
+   "instructor": 7,
+   "groups": [
+    1
+   ],
+   "enrollment": 25,
+   "room_type": "lecture"
+  },
+  {
+   "id": 40,
+   "name": "C016-LAB1",
+   "course": "C016",
+   "instructor": 1,
+   "groups": [
+    4
+   ],
+   "enrollment": 10,
+   "room_type": "lab"
+  },
+  {
+   "id": 41,
+   "name": "C010-S1",
+   "course": "C010",
+   "instructor": 8,
+   "groups": [
+    2
+   ],
+   "enrollment": 12,
+   "room_type": "seminar"
+  },
+  {
+   "id": 42,
+   "name": "C036-S1",
+   "course": "C036",
+   "instructor": 7,
+   "groups": [
+    3
+   ],
+   "enrollment": 27,
+   "room_type": "seminar"
+  },
+  {
+   "id": 43,
+   "name": "C012-L1",
+   "course": "C012",
+   "instructor": 8,
+   "groups": [
+    2
+   ],
+   "enrollment": 56,
+   "room_type": "lecture"
+  },
+  {
+   "id": 44,
+   "name": "C026-LAB1",
+   "course": "C026",
+   "instructor": 0,
+   "groups": [
+    0,
+    1
+   ],
+   "enrollment": 22,
+   "room_type": "lab"
+  },
+  {
+   "id": 45,
+   "name": "C015-L1",
+   "course": "C015",
+   "instructor": 7,
+   "groups": [
+    3,
+    4
+   ],
+   "enrollment": 29,
+   "room_type": "lecture"
+  },
+  {
+   "id": 46,
+   "name": "C029-L1",
+   "course": "C029",
+   "instructor": 3,
+   "groups": [
+    0
+   ],
+   "enrollment": 46,
+   "room_type": "lecture"
+  },
+  {
+   "id": 47,
+   "name": "C008-L1",
+   "course": "C008",
+   "instructor": 2,
+   "groups": [
+    4
+   ],
+   "enrollment": 36,
+   "room_type": "lecture"
+  },
+  {
+   "id": 48,
+   "name": "C038-L1",
+   "course": "C038",
+   "instructor": 7,
+   "groups": [
+    0
+   ],
+   "enrollment": 41,
+   "room_type": "lecture"
+  },
+  {
+   "id": 49,
+   "name": "C002-LAB1",
+   "course": "C002",
+   "instructor": 6,
+   "groups": [
+    3,
+    4
+   ],
+   "enrollment": 11,
+   "room_type": "lab"
+  }
+ ],
+ "instructors": [
+  "I01",
+  "I02",
+  "I03",
+  "I04",
+  "I05",
+  "I06",
+  "I07",
+  "I08",
+  "I09"
+ ],
+ "groups": [
+  "G01",
+  "G02",
+  "G03",
+  "G04",
+  "G05"
+ ],
+ "slot_penalty": [
+  [
+   0.5,
+   0.0,
+   0.0,
+   0.25,
+   0.8
+  ],
+  [
+   0.5,
+   0.0,
+   0.0,
+   0.25,
+   0.8
+  ],
+  [
+   0.5,
+   0.0,
+   0.0,
+   0.25,
+   0.8
+  ],
+  [
+   0.5,
+   0.0,
+   0.0,
+   0.25,
+   0.8
+  ],
+  [
+   0.8,
+   0.3,
+   0.3,
+   1.55,
+   2.1
+  ]
+ ],
+ "weights": {
+  "slot": 10.0,
+  "gap_student": 10.0,
+  "gap_instructor": 4.0,
+  "utilization": 20.0,
+  "day_balance": 12.0
+ },
+ "meta": {
+  "seed": 22,
+  "description": "50 sessions, 5x5 slots, 8 rooms",
+  "planted_attempts": 1
+ }
+}
